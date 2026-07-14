@@ -33,6 +33,7 @@ I'm currently focused on strengthening my data analytics skills through hands-on
 - Git
 - GitHub
 - Jupyter Notebook
+- VS Code
 
 ---
 
