@@ -61,7 +61,7 @@ I'm currently focused on strengthening my data analytics skills through hands-on
 ## 📫 Connect with Me
 
 💼 **LinkedIn**  
-www.linkedin.com/in/meerab-khan-03d
+https://www.linkedin.com/in/meerab-khann/
 
 📧 **Email**  
 meerabkhan133@gmail.com
